@@ -1,0 +1,11 @@
+node_modules/
+
+form-builder-frontend/node_modules/
+form-builder-frontend/build/
+
+form-builder-backend/node_modules/
+form-builder-backend/uploads/
+form-builder-backend/.env
+
+.DS_Store
+Thumbs.db

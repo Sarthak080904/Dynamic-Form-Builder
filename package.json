@@ -1,0 +1,13 @@
+{
+  "name": "form-builder-workspace",
+  "private": true,
+  "scripts": {
+    "start": "concurrently -n backend,frontend -c yellow,cyan \"npm --prefix form-builder-backend start\" \"npm --prefix form-builder-frontend start\"",
+    "backend": "npm --prefix form-builder-backend start",
+    "frontend": "npm --prefix form-builder-frontend start",
+    "install:all": "npm install --prefix form-builder-backend && npm install --prefix form-builder-frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
